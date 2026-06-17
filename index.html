@@ -1,476 +1,133 @@
-<!DOCTYPE html>
-<html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MAVI Insurance | Asesoría en Seguros</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-firestore-compat.js"></script>
-
-    <link rel="stylesheet" href="style.css">
-</head>
+<link rel="stylesheet" href="assets/Css/HeaderFooter.css"> <!--stylos header y footer-->
+<link rel="stylesheet" href="styles/indexstyle.css"> <!--stylos index-->
+<link rel="shortcut icon" href="images/favi-icon/faviicon.png" type="image/x-icon"> <!--icono superior-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!--Libreria para iconos-->
 
 <body>
+    <div id="header"></div><!-- inportar header -->
 
-    <div class="blob-bg">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
+
+
+
+
+
+
+    <!-- contenido principal -->
+
+
+    <div class="seccion-sobre">
+        <!-- Columna izquierda: imagen -->
+        <div class="sobre-img">
+            <img src="images/index/maria index.jpg" alt="Asesora de seguros">
+        </div>
+
+        <!-- Columna derecha: contenido -->
+        <div class="sobre-contenido">
+            <p class="etiqueta-vertical">MAVI INSURANCE</p>
+            <h2>¿Necesitas Asesoramiento?<br>Habla con <strong>Nosotros</strong></h2>
+            <p>
+                En <strong>Mavi Insurance</strong> somos especialistas en asesoría de seguros personalizados.
+                Ayudamos a individuos y empresas a encontrar la cobertura ideal, analizando cada caso con atención y
+                compromiso.
+                Nos apasiona ofrecer tranquilidad mediante soluciones prácticas, claras y adaptadas a tus necesidades
+                reales.
+            </p>
+            <div class="botones">
+                <a href="/html/principal/contacto.html" class="btn primario">HABLAR CON UN ASESOR</a>
+                <!--<a href="#" class="btn secundario">DESCARGAR INFORMACIÓN</a>-->
+            </div>
+        </div>
     </div>
+    <!-- acreditaciones y estadisticas   -->
+    <div class="estadisticas">
+        <div class="decoracion-linea"></div>
 
-    <nav id="navbar">
-        <div class="logo">MAVI Insurance</div>
-        <ul class="nav-links">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-        </ul>
-        <a href="#contacto" class="btn-nav">Contactar</a>
-    </nav>
-
-    <section id="inicio" class="hero">
-        <div class="hero-content reveal">
-            <h1>Tu protección merece un toque <span>Humano.</span></h1>
-            <p>Asesoría personalizada en seguros con el corazón en Chicago e impacto en todo el país. Protege lo que más
-                valoras con expertos a tu lado.</p>
-            <div class="hero-buttons">
-                <a href="#servicios" class="btn-main">Ver Coberturas</a>
-                <a href="#contacto" class="btn-outline">Cotizar Seguro</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="nosotros" class="about">
-        <h2 class="section-title reveal">Nuestros Expertos</h2>
-        <div class="advisors-grid">
-
-            <div class="advisor-card glass-card reveal">
-                <div class="advisor-img-wrapper">
-                    <img src="image/MariaWilliam.png" alt="Maria William">
-                </div>
-                <h3>Maria William</h3>
-                <h4>Asesora de Salud</h4>
-                <p>"Tu bienestar, nuestra prioridad. Te acompaño con empatía en cada paso de tu elección."</p>
+        <div class="estadisticas-grid">
+            <!-- Tarjeta 1 -->
+            <div class="card">
+                <img src="images/index-estadistica/reloj.png" alt="Icono experiencia">
+                <h3>12+</h3>
+                <p>Años de experiencia</p>
             </div>
 
-            <div class="advisor-card glass-card reveal delay-1">
-                <div class="advisor-img-wrapper">
-                    <img src="image/Vicente Morillo.jpg" alt="Vicente Morillo">
-                </div>
-                <h3>Vicente Morillo</h3>
-                <h4>Asesor de Servicios</h4>
-                <p>"Protege lo que más valoras. Experto técnico en pólizas de hospitalización y emergencias."</p>
+            <!-- Tarjeta 2 -->
+            <div class="card">
+                <img src="images/index-estadistica/licencia.png" alt="Icono licencia">
+                <h3>10+</h3>
+                <p>Licencia muchos estados</p>
             </div>
 
-        </div>
-    </section>
-
-    <section id="servicios" class="services">
-        <h2 class="section-title reveal">Soluciones a tu Medida</h2>
-        <div class="services-grid">
-            <div class="glass-card service-card reveal">
-                <i class="fas fa-hospital"></i>
-                <h3>Hospitalización</h3>
-                <p>Efectivo directo al ser admitido para cubrir gastos extras.</p>
-            </div>
-            <div class="glass-card service-card reveal delay-1">
-                <i class="fas fa-ambulance"></i>
-                <h3>Accidentes</h3>
-                <p>Cobertura inmediata ante percances y urgencias médicas.</p>
-            </div>
-            <div class="glass-card service-card reveal delay-2">
-                <i class="fas fa-tooth"></i>
-                <h3>Dental y Visión</h3>
-                <p>Exámenes, lentes y tratamientos especializados.</p>
-            </div>
-            <div class="glass-card service-card reveal">
-                <i class="fas fa-heartbeat"></i>
-                <h3>Enfermedades</h3>
-                <p>Monto garantizado frente a diagnósticos críticos.</p>
-            </div>
-            <div class="glass-card service-card reveal delay-1">
-                <i class="fas fa-wheelchair"></i>
-                <h3>Discapacidad</h3>
-                <p>Protección de ingresos por incapacidad o reposo.</p>
-            </div>
-            <div class="glass-card service-card reveal delay-2">
-                <i class="fas fa-hands-holding-child"></i>
-                <h3>Seguro de Vida</h3>
-                <p>Tranquilidad financiera para el futuro de tu familia.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="contacto" class="contact">
-        <div class="contact-container glass-card reveal">
-            <div class="contact-info">
-                <h2>Comienza tu <span>Protección</span></h2>
-                <p>Déjanos tus datos. Te contactaremos por WhatsApp al instante para una asesoría sin costo.</p>
-                <div class="contact-details">
-                    <p><i class="fab fa-whatsapp"></i> +1 786-345-0994</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Chicago, IL</p>
-                </div>
-            </div>
-            <form id="maviForm" class="contact-form">
-                <div class="input-group">
-                    <input type="text" id="nombre" required placeholder=" ">
-                    <label>Nombre Completo</label>
-                </div>
-                <div class="input-group">
-                    <input type="tel" id="whatsapp" required placeholder=" ">
-                    <label>WhatsApp (ej. +1 000 000)</label>
-                </div>
-                <div class="input-group">
-                    <select id="servicio" required>
-                        <option value="" disabled selected>Elige un servicio...</option>
-                        <option value="Hospitalización">Hospitalización</option>
-                        <option value="Accidentes">Accidentes</option>
-                        <option value="Dental/Visión">Dental / Visión</option>
-                        <option value="Vida/Críticas">Vida / Enf. Críticas</option>
-                    </select>
-                </div>
-                <div class="input-group">
-                    <textarea id="mensaje" rows="3" required placeholder=" "></textarea>
-                    <label>Mensaje o duda</label>
-                </div>
-                <button type="submit" id="submitBtn" class="btn-main full-width">
-                    <span>Enviar a WhatsApp</span> <i class="fas fa-paper-plane"></i>
-                </button>
-            </form>
-        </div>
-    </section>
-    <div id="popup-overlay" class="popup-overlay" style="display: none;">
-        <div class="popup-box">
-            <button id="close-popup" class="close-btn"><i class="fas fa-times"></i></button>
-
-            <img id="popup-img" src="" alt="Promoción MAVI" style="display: none;">
-
-            <div class="popup-content">
-                <h2 id="popup-title">Título Promo</h2>
-                <p id="popup-desc">Descripción de la promoción o formulario corto.</p>
-
-                <button id="popup-action-btn" class="btn-primary" style="display: none;">Aprovechar Oferta</button>
+            <!-- Tarjeta 3 -->
+            <div class="card">
+                <img src="images/index-estadistica/clientes-felices.png" alt="Icono cliente feliz">
+                <h3>1000+</h3>
+                <p>Clientes satisfechos</p>
             </div>
         </div>
     </div>
 
-    <script src="script.js"></script>
-    <style>
-        /* Estilos del Pop-up con Glassmorphism */
-        :root {
-            --mavi-pink: #e91e63;
-            --mavi-glass: rgba(255, 255, 255, 0.85);
-            --mavi-text: #2d3436;
-        }
-
-        #mavi-popup-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(255, 192, 203, 0.15);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            z-index: 100000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.6s ease;
-            font-family: 'Outfit', sans-serif, Arial, Helvetica;
-        }
-
-        #mavi-popup-overlay.show {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        .mavi-popup-card {
-            background: var(--mavi-glass);
-            border: 1px solid rgba(255, 255, 255, 0.5);
-            border-radius: 40px;
-            width: 90%;
-            max-width: 420px;
-            padding: 35px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
-            position: relative;
-            text-align: center;
-            transform: scale(0.8) translateY(30px);
-            transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        #mavi-popup-overlay.show .mavi-popup-card {
-            transform: scale(1) translateY(0);
-        }
-
-        /* Contenedor de imagen orgánico (Blob) */
-        .mavi-img-container {
-            width: 100%;
-            height: 200px;
-            margin-bottom: 20px;
-            overflow: hidden;
-            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
-        }
-
-        .mavi-img-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .mavi-popup-card h2 {
-            font-size: 26px;
-            color: var(--mavi-text);
-            margin-bottom: 8px;
-            margin-top: 0;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-            line-height: 1.2;
-        }
-
-        .mavi-popup-card p {
-            font-size: 15px;
-            color: #636e72;
-            line-height: 1.5;
-            margin-top: 0;
-            margin-bottom: 25px;
-        }
-
-        /* Input y Botón */
-        .mavi-popup-form input {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.6);
-            border: 1px solid rgba(0, 0, 0, 0.08);
-            padding: 14px 20px;
-            box-sizing: border-box;
-            border-radius: 20px;
-            margin-bottom: 12px;
-            font-size: 14px;
-            outline: none;
-            transition: all 0.3s;
-            color: var(--mavi-text);
-        }
-
-        .mavi-popup-form input:focus {
-            background: #fff;
-            border-color: var(--mavi-pink);
-            box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.1);
-        }
-
-        .mavi-popup-btn {
-            width: 100%;
-            padding: 16px;
-            background: var(--mavi-pink);
-            color: white;
-            border: none;
-            border-radius: 20px;
-            font-weight: 700;
-            font-size: 16px;
-            cursor: pointer;
-            transition: all 0.3s;
-            box-shadow: 0 10px 15px rgba(233, 30, 99, 0.2);
-        }
-
-        .mavi-popup-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 15px 20px rgba(233, 30, 99, 0.3);
-        }
-
-        .mavi-close-x {
-            position: absolute;
-            top: 15px;
-            right: 20px;
-            background: rgba(0, 0, 0, 0.05);
-            border: none;
-            font-size: 20px;
-            color: #636e72;
-            cursor: pointer;
-            width: 36px;
-            height: 36px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.3s;
-            z-index: 10;
-        }
-
-        .mavi-close-x:hover {
-            color: var(--mavi-text);
-            background: rgba(0, 0, 0, 0.1);
-        }
-    </style>
-
-    <div id="mavi-popup-overlay">
-        <div class="mavi-popup-card">
-            <button class="mavi-close-x" onclick="cerrarPopUpMavi()">&#10005;</button>
-            <div id="mavi-popup-inner">
+    <!-- asociados -->
+    <section class="aliados">
+        <div class="aliados-texto">
+            <p class="etiqueta-vertical">ALIADOS</p>
+            <h2>Empresas asociadas a Mavi Insurance</h2>
+            <p>
+                Trabajamos con aseguradoras y socios tecnológicos líderes para ofrecer un servicio integral y confiable.
+            </p>
+            <div class="botones-slider">
+                <button id="btn-1" class="activo">Aseguradoras</button>
+                <button id="btn-2">Siguiente</button>
             </div>
         </div>
-    </div>
 
-    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-firestore-compat.js"></script>
+        <div class="aliados-slider">
+            <div class="grupo-logos grupo-activo" id="grupo-1">
+                <img src="images/index-asosiados/ambetter.png" alt="ambetter">
+                <img src="images/index-asosiados/AmeriHealth.png" alt="AmeriHealth">
+                <img src="images/index-asosiados/Ameritas.png" alt="Ameritas">
+                <img src="images/index-asosiados/blue-cross.png" alt="BlueCross">
+                <img src="images/index-asosiados/cigna.png" alt="Cigna">
+                <img src="images/index-asosiados/CombinedInsurance.png" alt="Combined">
+            </div>
 
+            <div class="grupo-logos" id="grupo-2">
+                <img src="images/index-asosiados/FideLityLife.png" alt="Fidelity">
+                <img src="images/index-asosiados/Florida Blue.png" alt="Florida Blue">
+                <img src="images/index-asosiados/Milina HealthCare.webp" alt="Molina">
+                <img src="images/index-asosiados/oscar.webp" alt="Oscar">
+                <img src="images/index-asosiados/United HealthCAre.png" alt="United Healthcare">
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <div id="footer"></div><!-- inportar footer -->
+    <script src="scripts/index-script.js"></script> <!-- inportar script de asociados -->
+
+    <script src="assets/script.js"></script>
     <script>
-        // 1. Configuración de Firebase
-        const fbConfigClient = {
-            apiKey: "AIzaSyDFKfRqqCXncPac9pN68gLrkFuxEZtyoag",
-            authDomain: "maviinsuranceweb.firebaseapp.com",
-            projectId: "maviinsuranceweb",
-            storageBucket: "maviinsuranceweb.firebasestorage.app",
-            messagingSenderId: "900793248685",
-            appId: "1:900793248685:web:5f0ae7a41981e2fbc3cf24"
-        };
+        // Cargar HEADER
+        fetch('Parciales HF/header.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
 
-        if (!firebase.apps.length) firebase.initializeApp(fbConfigClient);
-        const dbClient = firebase.firestore();
-
-        let campanaActual = null;
-
-        // 2. Cargar campaña aleatoria activa
-        async function initMaviAds() {
-            if (sessionStorage.getItem('mavi_ads_seen') === 'true') return;
-
-            try {
-                const snap = await dbClient.collection('campanas').where('activo', '==', true).get();
-                const now = new Date();
-                let activePromos = [];
-
-                snap.forEach(doc => {
-                    const data = doc.data();
-                    const inicio = new Date(data.fechaInicio);
-                    const fin = new Date(data.fechaFin);
-
-                    if (now >= inicio && now <= fin) {
-                        activePromos.push({ ...data, id: doc.id });
-                    }
-                });
-
-                if (activePromos.length > 0) {
-                    // Elegir una campaña al azar
-                    const randomIndex = Math.floor(Math.random() * activePromos.length);
-                    campanaActual = activePromos[randomIndex];
-                    renderMaviUI(campanaActual);
-                }
-            } catch (error) {
-                console.error("Error al cargar campañas:", error);
-            }
-        }
-
-        // 3. Dibujar el diseño en pantalla
-        function renderMaviUI(c) {
-            const container = document.getElementById('mavi-popup-inner');
-            const imgUrl = (c.imagenes && c.imagenes.length > 0) ? c.imagenes[0] : '';
-
-            let html = '';
-            const imgHTML = imgUrl ? `<div class="mavi-img-container"><img src="${imgUrl}" alt="Promo MAVI"></div>` : '';
-            const textHTML = `<h2>${c.titulo}</h2><p>${c.texto}</p>`;
-
-            if (c.tipo === 'solo_imagen') {
-                html = imgHTML;
-            } else if (c.tipo === 'titulo_superior') {
-                html = textHTML + imgHTML;
-            } else if (c.tipo === 'titulo_inferior') {
-                html = imgHTML + textHTML;
-            } else if (c.tipo === 'con_formulario') {
-                let fields = '';
-                if (c.camposForm) {
-                    c.camposForm.forEach((f, i) => {
-                        fields += `<input type="${f.tipo}" id="mavi-input-${i}" placeholder="${f.nombre}" required>`;
-                    });
-                }
-                html = imgHTML + textHTML + `
-                <div class="mavi-popup-form">
-                    ${fields}
-                    <button class="mavi-popup-btn" type="button" onclick="enviarLeadPromo(this)">Solicitar Promoción</button>
-                </div>
-            `;
-            }
-
-            container.innerHTML = html;
-
-            // Aparece sutilmente después de 2 segundos
-            setTimeout(() => {
-                document.getElementById('mavi-popup-overlay').classList.add('show');
-            }, 2000);
-        }
-
-        // 4. Enviar datos a la tabla de Leads en Firebase
-        window.enviarLeadPromo = async function (btnElement) {
-            if (!campanaActual || !campanaActual.camposForm) return;
-
-            let datosCapturados = [];
-            let estaCompleto = true;
-
-            campanaActual.camposForm.forEach((campo, index) => {
-                const inputEl = document.getElementById(`mavi-input-${index}`);
-                if (!inputEl.value.trim()) estaCompleto = false;
-                datosCapturados.push(`${campo.nombre}: ${inputEl.value}`);
+                // Cargar el script del menú luego de insertar el header
+                const script = document.createElement('script');
+                script.src = 'assets/script.js';
+                document.body.appendChild(script);
             });
 
-            if (!estaCompleto) {
-                alert("Por favor, completa todos los campos para continuar.");
-                return;
-            }
-
-            const textoOriginal = btnElement.innerText;
-            btnElement.innerText = "Enviando...";
-            btnElement.disabled = true;
-
-            const posibleNombre = document.getElementById('mavi-input-0') ? document.getElementById('mavi-input-0').value : 'Lead Ads';
-            const posibleContacto = document.getElementById('mavi-input-1') ? document.getElementById('mavi-input-1').value : '-';
-            const detallesString = datosCapturados.join(" | ");
-
-            const nuevoLead = {
-                nombre: posibleNombre,
-                whatsapp: posibleContacto,
-                servicio: campanaActual.nombre,
-                origen: "Campaña Ads",
-                estado: "Pendiente",
-                detallesExtra: detallesString,
-                fechaRegistro: firebase.firestore.FieldValue.serverTimestamp()
-            };
-
-            try {
-                await dbClient.collection('leads').add(nuevoLead);
-                btnElement.innerText = "¡Enviado con éxito!";
-                btnElement.style.backgroundColor = "#10b981"; // Verde éxito
-
-                setTimeout(() => { cerrarPopUpMavi(); }, 1800);
-
-            } catch (error) {
-                console.error("Error al guardar lead:", error);
-                btnElement.innerText = textoOriginal;
-                btnElement.disabled = false;
-                alert("Ocurrió un error de conexión. Intenta de nuevo.");
-            }
-        }
-
-        // 5. Cerrar y silenciar por la sesión
-        window.cerrarPopUpMavi = function () {
-            document.getElementById('mavi-popup-overlay').classList.remove('show');
-            sessionStorage.setItem('mavi_ads_seen', 'true');
-        }
-
-        // Iniciar cuando cargue la página
-        document.addEventListener("DOMContentLoaded", initMaviAds);
-
+        // Cargar FOOTER
+        fetch('Parciales HF/footer.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
     </script>
 
 </body>
-
-
-</html>
