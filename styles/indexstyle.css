@@ -97,17 +97,24 @@ html, body {
     text-align: center;
   }
 
+  /* Ocultar el texto vertical en celular */
   .etiqueta-vertical {
-    writing-mode: horizontal-tb;
-    transform: none;
-    margin-bottom: 10px;
+    display: none; 
+  }
+
+  /* Mostrar la imagen en celular */
+ .imagen-etiqueta-movil {
+    display: block;
+    margin: 0 auto 15px auto;
+    max-width: 200px;
+    width: 180%; /* Añade esta línea para asegurar que tome un ancho visible */
+    height: auto;
   }
 
   .botones {
     justify-content: center;
   }
 }
-
 
 /* De acreditaciones */
 
@@ -272,3 +279,32 @@ html, body {
 }
 
 
+/* 1. PRIMERO: Ocultar la imagen en vista de escritorio por defecto */
+.imagen-etiqueta-movil {
+  display: none;
+}
+
+/* 2. DESPUÉS: Reglas responsivas (asegúrate de que todo esto esté al final de tu archivo CSS) */
+@media (max-width: 768px) {
+  .seccion-sobre {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .etiqueta-vertical {
+    display: none; 
+  }
+
+  /* Mostrar la imagen en celular */
+  .imagen-etiqueta-movil {
+    display: block;
+    margin: 0 auto 15px auto;
+    max-width: 150px;
+    width: 100%; /* Cambiado de 180% a 100% para evitar desbordes */
+    height: auto;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+}
