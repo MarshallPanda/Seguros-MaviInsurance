@@ -874,10 +874,11 @@ input, select, textarea { font-size: 16px; } /* evita el zoom en iPhone */
 
 @media (max-width: 900px) {
   .hero-grid, .split, .advisor, .contact-grid, .help-panel { grid-template-columns: minmax(0, 1fr); }
-  .hero-visual { min-height: 0; margin-top: 8px; }
+  .hero-visual { min-height: 0; margin-top: 8px; padding-top: 72px; }
   .hero-person { width: min(72%, 330px); }
   .hero-blob { width: min(88%, 380px); }
-  .float-a { left: 0; top: 18%; }
+  .float-a { left: 0; top: 0; }
+  .hero-ring { top: 40px; }
   .float-b { right: 0; bottom: 10%; }
   .advisor.flip .advisor-media { order: 0; }
   .advisor-media { max-width: 460px; width: 100%; }
