@@ -1,52 +1,117 @@
-<!-- En el <head> -->
-<link rel="stylesheet" href="/assets/Css/HeaderFooter.css"> <!-- Estilos header/footer -->
-<link rel="shortcut icon" href="/images/favi-icon/faviicon.png" type="image/x-icon"> <!-- Favicon -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- Iconos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Preguntas frecuentes | Mavi Insurance</title>
+  <meta name="description" content="Respuestas a las preguntas más comunes sobre seguros, cotizaciones y atención a clientes.">
+  <meta name="theme-color" content="#f4a5bb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Preguntas frecuentes | Mavi Insurance">
+  <meta property="og:description" content="Respuestas a las preguntas más comunes sobre seguros, cotizaciones y atención a clientes.">
+  <link rel="icon" type="image/png" href="../../images/web/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../images/web/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..700,0..100;1,9..144,400..600,0..100&family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/mavi.css">
+</head>
+<body data-page="faqs">
+  <script src="../../assets/js/layout.js" data-root="../../"></script>
 
-<body>
-  <!-- HEADER -->
-  <div id="header-placeholder"></div>
+  <main id="contenido">
 
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Ruta"><a href="../../index.html">Inicio</a><i class="fa-solid fa-chevron-right"></i><span aria-current="page">Preguntas frecuentes</span></nav>
+        <p class="eyebrow">FAQs</p>
+        <h1 class="display">Respuestas <em>claras</em> a tus dudas</h1>
+        <p class="lead">Lo que más nos preguntan sobre seguros, cotizaciones y atención a clientes.</p>
+      </div>
+    </section>
 
+    <section class="section" style="padding-top:8px">
+      <div class="container faq-layout">
+        <aside class="faq-side">
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <label class="visually-hidden" for="faq-search">Buscar una pregunta</label>
+            <input id="faq-search" type="search" placeholder="Buscar una pregunta" autocomplete="off" enterkeyhint="search">
+          </div>
+          <nav class="faq-cats" aria-label="Categorías"><a href="#general">Sobre Mavi Insurance<span>4</span></a><a href="#cotizar">Cotizar y contratar<span>3</span></a><a href="#coberturas">Coberturas<span>3</span></a><a href="#clientes">Si ya eres cliente<span>2</span></a></nav>
+        </aside>
+        <div>
+          <div class="faq-group" data-reveal>
+            <h2 id="general">Sobre Mavi Insurance</h2>
+            <details class="faq">
+              <summary>¿Qué hace Mavi Insurance?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Somos asesores de seguros. Analizamos tu situación, comparamos opciones entre las aseguradoras con las que trabajamos y te ayudamos a contratar la cobertura que mejor se adapta a ti y a tu familia.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Qué tipos de seguro puedo contratar con ustedes?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Hospitalización, accidentes, visión y odontología, enfermedades críticas, discapacidad y reposo, y seguros de vida. Puedes ver el detalle en <a href="../../html/principal/servicios.html">Servicios</a>.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Con qué aseguradoras trabajan?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Entre otras: Ambetter, AmeriHealth, Ameritas, Blue Cross Blue Shield, Cigna, Combined Insurance, Fidelity Life, Florida Blue, Molina Healthcare, Oscar y UnitedHealthcare.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿En qué estados pueden asesorarme?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Contamos con licencia en más de 10 estados. Escríbenos indicando el estado donde vives y te confirmamos si podemos atenderte.</p></div>
+            </details>
+          </div>
+          <div class="faq-group" data-reveal>
+            <h2 id="cotizar">Cotizar y contratar</h2>
+            <details class="faq">
+              <summary>¿Cómo pido una cotización?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Completa el <a href="../../html/principal/contacto.html">formulario de contacto</a> o escríbenos directo por WhatsApp. Un asesor revisa tu caso y te responde con opciones.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Qué datos necesito para cotizar?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Tu nombre, un número de contacto, el estado donde vives, las edades de las personas a asegurar y el tipo de cobertura que te interesa. En el <a href="../../html/segundario/ayuda.html">Centro de ayuda</a> tienes la lista completa.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Me pueden atender en español?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Sí. Toda la asesoría puede ser en español, de principio a fin.</p></div>
+            </details>
+          </div>
+          <div class="faq-group" data-reveal>
+            <h2 id="coberturas">Coberturas</h2>
+            <details class="faq">
+              <summary>¿En qué se diferencia un seguro de hospitalización de un seguro médico?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>El seguro médico paga directamente parte de tus gastos de salud. El seguro de hospitalización es complementario: te entrega un monto en efectivo cuando eres admitido en un hospital, y puedes usarlo para lo que necesites (deducibles, renta, transporte, etc.).</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Puedo tener más de un seguro a la vez?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Sí. Los seguros complementarios están pensados para combinarse con tu plan médico y entre ellos. Te ayudamos a elegir una combinación que no duplique coberturas.</p></div>
+            </details>
+            <details class="faq">
+              <summary>¿Qué es un período de espera?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Es el tiempo que debe pasar desde que contratas hasta que ciertas coberturas se activan. Varía según la aseguradora y el tipo de seguro; te lo indicamos antes de contratar.</p></div>
+            </details>
+          </div>
+          <div class="faq-group" data-reveal>
+            <h2 id="clientes">Si ya eres cliente</h2>
+            <details class="faq">
+              <summary>¿Cómo hago un cambio en mi póliza?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Envíanos tu solicitud desde la página de <a href="../../html/segundario/soporte.html">Soporte</a> o por WhatsApp. Te indicamos los pasos y los documentos necesarios.</p></div>
+            </details>
+            <details class="faq">
+              <summary>Tengo un problema con un reclamo, ¿pueden ayudarme?<span class="pm" aria-hidden="true"><i class="fa-solid fa-plus"></i></span></summary>
+              <div class="answer"><p>Sí. Escríbenos con tu número de póliza y una descripción de lo ocurrido. Te orientamos y te acompañamos en el proceso con la aseguradora.</p></div>
+            </details>
+          </div>
+          <div class="faq-empty">
+            <strong>No encontramos esa pregunta.</strong>
+            <p class="muted" style="margin-top:6px">Escríbenos por <a href="https://wa.me/17863487699?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20seguros." target="_blank" rel="noopener" style="color:var(--pink-deep);font-weight:600">WhatsApp</a> y te respondemos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
+  </main>
 
-
-
-
-  <!-- Contenido principal aquí -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  <!-- FOOTER -->
-  <div id="footer-placeholder"></div>
-
-  <!-- Script principal -->
-  <script src="/assets/script.js"></script>
-
-  <script>
-    // Cargar HEADER (ajusta ruta según ubicación del HTML)
-    fetch('../../Parciales HF/header.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('header-placeholder').innerHTML = data;
-      });
-
-    // Cargar FOOTER
-    fetch('../../Parciales HF/footer.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('footer-placeholder').innerHTML = data;
-      });
-  </script>
+  <script src="../../assets/js/main.js" defer></script>
 </body>
+</html>

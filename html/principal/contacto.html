@@ -1,114 +1,122 @@
-<!-- En el <head> -->
-<link rel="stylesheet" href="/assets/Css/HeaderFooter.css"> <!-- Estilos header/footer -->
-<link rel="stylesheet" href="/styles/contactostyle.css"> <!-- Estilos logos whatsapp -->
-<link rel="shortcut icon" href="/images/favi-icon/faviicon.png" type="image/x-icon"> <!-- Favicon -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- Iconos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contacto | Mavi Insurance</title>
+  <meta name="description" content="Pide tu cotización de seguro y recibe respuesta por WhatsApp.">
+  <meta name="theme-color" content="#f4a5bb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | Mavi Insurance">
+  <meta property="og:description" content="Pide tu cotización de seguro y recibe respuesta por WhatsApp.">
+  <link rel="icon" type="image/png" href="../../images/web/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../images/web/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..700,0..100;1,9..144,400..600,0..100&family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/mavi.css">
+</head>
+<body data-page="contacto">
+  <script src="../../assets/js/layout.js" data-root="../../"></script>
 
-<body>
-  <!-- HEADER -->
-  <div id="header-placeholder"></div>
+  <main id="contenido">
 
+    <section class="page-hero" style="padding-bottom:0">
+      <div class="container">
+        <nav class="crumbs" aria-label="Ruta"><a href="../../index.html">Inicio</a><i class="fa-solid fa-chevron-right"></i><span aria-current="page">Contacto</span></nav>
+      </div>
+    </section>
 
+    <section class="section" style="padding-top:8px">
+      <div class="container contact-grid">
+        <div class="contact-intro" data-reveal>
+          <p class="eyebrow">Contacto</p>
+          <h1 class="display" style="font-size:clamp(2.3rem,5vw,3.8rem)">Hablemos de <em>tu seguro</em></h1>
+          <p class="lead" style="margin-top:20px">Déjanos tus datos y se abrirá WhatsApp con tu mensaje listo. Un asesor te responde con opciones claras.</p>
+        </div>
 
-
-
-
-
-  <!-- Contenido principal aquí -->
-  <div class="formulario-contacto">
-    <form id="formulario">
-      <h2>Contáctanos</h2>
-
-      <label for="nombre">Nombres y Apellidos:</label>
-      <input type="text" id="nombre" required>
-
-      <label for="codigo">Código de país (sin +):</label>
-      <input type="text" id="codigo" placeholder="Ej. 1 para USA" required>
-
-      <label for="numero">Celular:</label>
-      <input type="text" id="numero" required>
-
-      <label for="servicio">Servicio de interés:</label>
-      <select id="servicio" required>
-        <option value="" disabled selected>Seleccione</option>
-        <option value="Seguro de Hospitalización">Seguro de Hospitalización</option>
-        <option value="Seguro de Accidentes">Seguro de Accidentes</option>
-        <option value="Seguro de Visión y Odontología">Seguro de Visión y Odontología</option>
-        <option value="Seguro de Enfermedades Críticas">Seguro de Enfermedades Críticas</option>
-        <option value="Seguro de Discapacidad y Reposo">Seguro de Discapacidad y Reposo</option>
-        <option value="Seguro de Vida">Seguro de Vida</option>
-        <option value="Otro">Otro</option>
-      </select>
-
-      <label for="mensaje">Mensaje:</label>
-      <textarea id="mensaje" rows="4" required></textarea>
-
-      <button type="submit">Enviar por WhatsApp</button>
-    </form>
-
-    <div class="chat-preview">
-      <div class="chat-header">
-        <img src="/images/favi-icon/faviicon.png" alt="Mavi Logo">
-        <!---<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Mavi Logo">-->
-        <div class="chat-info">
-          <span class="chat-title">Mavi Insurance</span>
-          <span class="chat-num" id="chat-num-preview"></span>
+        <div class="form-card" data-reveal style="--d:120ms">
+          <h2>Pide tu cotización</h2>
+          <p>Te toma menos de un minuto.</p>
+          <form class="form" data-wa="cotizacion" data-preview="preview-cotizacion" novalidate>
+            <div class="field full">
+              <label for="nombre">Nombre y apellido</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+              <span class="error">Escribe tu nombre.</span>
+            </div>
+            <div class="field">
+              <label for="telefono">Celular <small>(con código de país)</small></label>
+              <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="+1 305 000 0000" required>
+              <span class="error">Escribe un número válido.</span>
+            </div>
+            <div class="field">
+              <label for="estado">Estado donde vives <small>(opcional)</small></label>
+              <input id="estado" name="estado" type="text" autocomplete="address-level1" placeholder="Ej. Florida">
+            </div>
+            <div class="field full">
+              <label for="servicio">Seguro que te interesa</label>
+              <select id="servicio" name="servicio" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                  <option value="Seguro de Hospitalización">Seguro de Hospitalización</option>
+                  <option value="Seguro de Accidentes">Seguro de Accidentes</option>
+                  <option value="Seguro de Visión y Odontología">Seguro de Visión y Odontología</option>
+                  <option value="Seguro de Enfermedades Críticas">Seguro de Enfermedades Críticas</option>
+                  <option value="Seguro de Discapacidad y Reposo">Seguro de Discapacidad y Reposo</option>
+                  <option value="Seguro de Vida">Seguro de Vida</option>
+                  <option value="Otro / no estoy seguro">Otro / no estoy seguro</option>
+              </select>
+              <span class="error">Elige una opción.</span>
+            </div>
+            <div class="field full">
+              <label for="mensaje">Mensaje <small>(opcional)</small></label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos quiénes necesitan cobertura o cualquier duda."></textarea>
+            </div>
+            <div class="form-status" role="status" tabindex="-1">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Abrimos WhatsApp con tu mensaje. Solo falta que presiones <strong>enviar</strong>.</span>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit"><i class="fab fa-whatsapp"></i>Enviar por WhatsApp</button>
+            <p class="form-note">Tus datos no se guardan en esta página: el mensaje se envía desde tu propio WhatsApp.</p>
+          </form>
+          
+            <div class="wa-preview" id="preview-cotizacion" aria-live="polite">
+              <div class="wa-head">
+                <img src="../../images/web/logo-mavi.webp" alt="">
+                <div><strong>Mavi Insurance</strong><span>Vista previa de tu mensaje</span></div>
+              </div>
+              <div class="wa-body"><div class="wa-bubble empty">Tu mensaje aparecerá aquí mientras escribes…</div></div>
+            </div>
+        </div>
+        <div class="contact-channels" data-reveal>
+          <div class="channel-list">
+            <a class="channel" href="https://wa.me/17863487699?text=Hola%20Mavi%20Insurance%2C%20quisiera%20recibir%20asesor%C3%ADa%20sobre%20un%20seguro." target="_blank" rel="noopener">
+              <span class="ic wa"><i class="fab fa-whatsapp"></i></span>
+              <div><strong>WhatsApp</strong><span>La forma más rápida de hablar con nosotros</span></div>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="channel" href="tel:+17863487699">
+              <span class="ic"><i class="fa-solid fa-phone"></i></span>
+              <div><strong>+1 (786) 348-7699</strong><span>Llámanos directamente</span></div>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="channel" href="https://www.instagram.com/maviinsurance/" target="_blank" rel="noopener">
+              <span class="ic"><i class="fab fa-instagram"></i></span>
+              <div><strong>Instagram</strong><span>@maviinsurance</span></div>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="channel" href="https://www.facebook.com/profile.php?id=61571614533844" target="_blank" rel="noopener">
+              <span class="ic"><i class="fab fa-facebook-f"></i></span>
+              <div><strong>Facebook</strong><span>Mavi Insurance</span></div>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
         </div>
       </div>
-      <div class="chat-body" id="mensaje-chat">
-        <p class="placeholder">Tu mensaje aparecerá aquí...</p>
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Notificación flotante -->
-  <div class="wa-notification" id="wa-notification">
-    <div class="wa-header">
-      <img src="/images/favi-icon/faviicon.png" alt="Logo WhatsApp">
-      <strong>Mensaje enviado</strong>
-    </div>
-    <div class="wa-body">
-      <p><i class="fas fa-exclamation-circle"></i> Este mensaje fue enviado de forma privada. Un asesor se pondrá en
-        contacto contigo.</p>
-    </div>
-  </div>
+  </main>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  <!-- FOOTER -->
-  <div id="footer-placeholder"></div>
-
-  <!-- Script principal -->
-  <script src="/assets/script.js"></script>
-  <script src="/assets/sctiptjs/nodo.js"></script>
-
-  <script>
-    // Cargar HEADER (ajusta ruta según ubicación del HTML)
-    fetch('../../Parciales HF/header.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('header-placeholder').innerHTML = data;
-      });
-
-    // Cargar FOOTER
-    fetch('../../Parciales HF/footer.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('footer-placeholder').innerHTML = data;
-      });
-  </script>
+  <script src="../../assets/js/main.js" defer></script>
 </body>
+</html>

@@ -1,135 +1,219 @@
-<link rel="stylesheet" href="assets/Css/HeaderFooter.css"> <!--stylos header y footer-->
-<link rel="stylesheet" href="styles/indexstyle.css"> <!--stylos index-->
-<link rel="shortcut icon" href="images/favi-icon/faviicon.png" type="image/x-icon"> <!--icono superior-->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<!--Libreria para iconos-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mavi Insurance | Asesoría de seguros personalizada</title>
+  <meta name="description" content="Asesoría de seguros de hospitalización, accidentes, vida, visión y odontología. Te ayudamos a elegir la cobertura ideal.">
+  <meta name="theme-color" content="#f4a5bb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mavi Insurance | Asesoría de seguros personalizada">
+  <meta property="og:description" content="Asesoría de seguros de hospitalización, accidentes, vida, visión y odontología. Te ayudamos a elegir la cobertura ideal.">
+  <link rel="icon" type="image/png" href="./images/web/favicon-192.png">
+  <link rel="apple-touch-icon" href="./images/web/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..700,0..100;1,9..144,400..600,0..100&family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./assets/css/mavi.css">
+</head>
+<body data-page="inicio">
+  <script src="./assets/js/layout.js" data-root="./"></script>
 
-<body>
-    <div id="header"></div><!-- inportar header -->
+  <main id="contenido">
 
-
-
-
-
-
-
-    <!-- contenido principal -->
-
-
-    <div class="seccion-sobre">
-        <!-- Columna izquierda: imagen -->
-        <div class="sobre-img">
-            <img src="images/index/maria index.jpg" alt="Asesora de seguros">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Asesoría de seguros personalizada</p>
+          <h1 class="display" data-reveal style="--d:80ms">Tu seguro, explicado con calma y <span class="mark">elegido contigo</span>.</h1>
+          <p class="lead" data-reveal style="--d:160ms">En Mavi Insurance analizamos tu caso, comparamos opciones entre aseguradoras reconocidas y te acompañamos para que tengas la cobertura que de verdad necesitas.</p>
+          <div class="hero-actions" data-reveal style="--d:240ms">
+            <a class="btn btn-primary" href="./html/principal/contacto.html">Hablar con un asesor <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-ghost" href="./html/principal/servicios.html">Ver coberturas</a>
+          </div>
+          <div class="hero-trust" data-reveal style="--d:320ms">
+            <span><i class="fa-solid fa-circle-check"></i>Licencia en más de 10 estados</span>
+            <span><i class="fa-solid fa-circle-check"></i>Atención por WhatsApp</span>
+          </div>
         </div>
 
-        <!-- Columna derecha: contenido -->
-        <div class="sobre-contenido">
-            <p class="etiqueta-vertical">MAVI INSURANCE</p>
-            <img src="images/favi-icon/faviicon.png" alt="Mavi Insurance Logo" class="imagen-etiqueta-movil">
-            <h2>¿Necesitas Asesoramiento?<br>Habla con <strong>Nosotros</strong></h2>
-            <p>
-                
-                En <strong>Mavi Insurance</strong> somos especialistas en asesoría de seguros personalizados.
-                Ayudamos a individuos y empresas a encontrar la cobertura ideal, analizando cada caso con atención y
-                compromiso.
-                Nos apasiona ofrecer tranquilidad mediante soluciones prácticas, claras y adaptadas a tus necesidades
-                reales.
-            </p>
-            <div class="botones">
-                <a href="/html/principal/contacto.html" class="btn primario">HABLAR CON UN ASESOR</a>
-                <!--<a href="#" class="btn secundario">DESCARGAR INFORMACIÓN</a>-->
-            </div>
+        <div class="hero-visual" data-reveal style="--d:120ms">
+          <div class="hero-blob" aria-hidden="true"></div>
+          <div class="hero-ring" aria-hidden="true"></div>
+          <img class="hero-person" src="./images/web/maria-william.webp" alt="Maria William, asesora de Mavi Insurance" width="900" height="1351" fetchpriority="high">
+          <div class="float-card float-a"><span class="ic"><i class="fa-solid fa-heart"></i></span><div><strong>1000+</strong>clientes satisfechos</div></div>
+          <div class="float-card float-b"><span class="ic green"><i class="fa-solid fa-award"></i></span><div><strong>12+ años</strong>de experiencia</div></div>
         </div>
-    </div>
-    <!-- acreditaciones y estadisticas   -->
-    <div class="estadisticas">
-        <div class="decoracion-linea"></div>
+      </div>
 
-        <div class="estadisticas-grid">
-            <!-- Tarjeta 1 -->
-            <div class="card">
-                <img src="images/index-estadistica/reloj.png" alt="Icono experiencia">
-                <h3>12+</h3>
-                <p>Años de experiencia</p>
-            </div>
-
-            <!-- Tarjeta 2 -->
-            <div class="card">
-                <img src="images/index-estadistica/licencia.png" alt="Icono licencia">
-                <h3>10+</h3>
-                <p>Licencia muchos estados</p>
-            </div>
-
-            <!-- Tarjeta 3 -->
-            <div class="card">
-                <img src="images/index-estadistica/clientes-felices.png" alt="Icono cliente feliz">
-                <h3>1000+</h3>
-                <p>Clientes satisfechos</p>
-            </div>
+      <div class="container">
+        <div class="stats" data-reveal>
+          <div class="stat">
+            <span class="ic"><i class="fa-regular fa-clock"></i></span>
+            <div><div class="stat-num" data-count="12" data-suffix="+">12+</div><p>Años de experiencia</p></div>
+          </div>
+          <div class="stat">
+            <span class="ic"><i class="fa-solid fa-id-card"></i></span>
+            <div><div class="stat-num" data-count="10" data-suffix="+">10+</div><p>Estados con licencia</p></div>
+          </div>
+          <div class="stat">
+            <span class="ic"><i class="fa-regular fa-face-smile"></i></span>
+            <div><div class="stat-num" data-count="1000" data-suffix="+">1000+</div><p>Clientes satisfechos</p></div>
+          </div>
         </div>
-    </div>
-
-    <!-- asociados -->
-    <section class="aliados">
-        <div class="aliados-texto">
-            <p class="etiqueta-vertical">ALIADOS</p>
-            <h2>Empresas asociadas a Mavi Insurance</h2>
-            <p>
-                Trabajamos con aseguradoras y socios tecnológicos líderes para ofrecer un servicio integral y confiable.
-            </p>
-            <div class="botones-slider">
-                <button id="btn-1" class="activo">Aseguradoras</button>
-                <button id="btn-2">Siguiente</button>
-            </div>
-        </div>
-
-        <div class="aliados-slider">
-            <div class="grupo-logos grupo-activo" id="grupo-1">
-                <img src="images/index-asosiados/ambetter.png" alt="ambetter">
-                <img src="images/index-asosiados/AmeriHealth.png" alt="AmeriHealth">
-                <img src="images/index-asosiados/Ameritas.png" alt="Ameritas">
-                <img src="images/index-asosiados/blue-cross.png" alt="BlueCross">
-                <img src="images/index-asosiados/cigna.png" alt="Cigna">
-                <img src="images/index-asosiados/CombinedInsurance.png" alt="Combined">
-            </div>
-
-            <div class="grupo-logos" id="grupo-2">
-                <img src="images/index-asosiados/FideLityLife.png" alt="Fidelity">
-                <img src="images/index-asosiados/Florida Blue.png" alt="Florida Blue">
-                <img src="images/index-asosiados/Milina HealthCare.webp" alt="Molina">
-                <img src="images/index-asosiados/oscar.webp" alt="Oscar">
-                <img src="images/index-asosiados/United HealthCAre.png" alt="United Healthcare">
-            </div>
-        </div>
+      </div>
     </section>
 
+    <section class="section" aria-labelledby="coberturas-titulo">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Coberturas</p>
+          <h2 class="h2" id="coberturas-titulo">Protección para <em>cada etapa</em> de tu vida</h2>
+          <p class="lead">Seguros complementarios que te ayudan con los gastos que tu plan médico no cubre por completo.</p>
+        </div>
+        <div class="bento">
+          <a class="tile big" href="./html/principal/servicios.html#hospitalizacion" data-reveal>
+            <img src="./images/web/hospitalizacion.webp" alt="" loading="lazy">
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Hospitalización</h3>
+              <p>Recibe un monto en efectivo después de ser admitido en un hospital. Un apoyo real para cubrir gastos en los momentos más difíciles.</p>
+            </div>
+          </a>
+          <a class="tile " href="./html/principal/servicios.html#accidentes" data-reveal>
+            <span class="tile-ic"><i class="fa-solid fa-kit-medical"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Accidentes</h3>
+              <p>Te ayuda con los gastos si sufres un accidente y necesitas atención médica urgente, para que te enfoques en recuperarte.</p>
+            </div>
+          </a>
+          <a class="tile green" href="./html/principal/servicios.html#vision-odontologia" data-reveal>
+            <span class="tile-ic"><i class="fa-solid fa-tooth"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Visión y odontología</h3>
+              <p>Accede a exámenes de la vista, lentes, limpiezas dentales, consultas y tratamientos para toda la familia.</p>
+            </div>
+          </a>
+          <a class="tile white" href="./html/principal/servicios.html#enfermedades-criticas" data-reveal>
+            <span class="tile-ic"><i class="fa-solid fa-heart-pulse"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Enfermedades críticas</h3>
+              <p>Obtén un monto garantizado si te diagnostican una enfermedad grave como cáncer, un infarto o un derrame cerebral.</p>
+            </div>
+          </a>
+          <a class="tile " href="./html/principal/servicios.html#discapacidad" data-reveal>
+            <span class="tile-ic"><i class="fa-solid fa-hand-holding-medical"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Discapacidad y reposo</h3>
+              <p>Recibe un porcentaje de tu sueldo si quedas inhabilitado para trabajar o te indican reposo médico.</p>
+            </div>
+          </a>
+          <a class="tile wide green" href="./html/principal/servicios.html#vida" data-reveal>
+            <span class="tile-ic"><i class="fa-solid fa-people-roof"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>Seguro de vida</h3>
+              <p>Beneficios económicos para tu familia en caso de fallecimiento, enfermedad terminal o para cubrir gastos funerarios.</p>
+            </div>
+          </a>
+          <a class="tile wide white" href="./html/principal/contacto.html" data-reveal>
+            <span class="tile-ic"><i class="fa-regular fa-comments"></i></span>
+            <span class="tile-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+            <div class="tile-body">
+              <h3>¿No sabes cuál elegir?</h3>
+              <p>Cuéntanos tu situación y te recomendamos la combinación que mejor te cuida.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 
+    <section class="section" style="background:var(--pink-50)" aria-labelledby="pasos-titulo">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2 class="h2" id="pasos-titulo">Tres pasos y <em>listo</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step-num">01</span>
+            <h3>Nos cuentas tu situación</h3>
+            <p>Por WhatsApp o con el formulario: quién necesita cobertura, dónde vives y qué te preocupa.</p>
+          </li>
+          <li class="step" data-reveal style="--d:100ms">
+            <span class="step-num">02</span>
+            <h3>Comparamos opciones</h3>
+            <p>Revisamos planes de distintas aseguradoras y te explicamos diferencias y costos en palabras simples.</p>
+          </li>
+          <li class="step" data-reveal style="--d:200ms">
+            <span class="step-num">03</span>
+            <h3>Te acompañamos siempre</h3>
+            <p>Te ayudamos a contratar y seguimos a tu lado para cambios, dudas o reclamos.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
+    <section class="section" aria-labelledby="equipo-titulo">
+      <div class="container split">
+        <div data-reveal>
+          <p class="eyebrow">Nuestro equipo</p>
+          <h2 class="h2" id="equipo-titulo">Te atiende una persona que <em>conoce tu caso</em></h2>
+          <p class="lead" style="margin-top:20px">Somos especialistas en asesoría de seguros personalizados. Ayudamos a personas y empresas a encontrar la cobertura ideal, analizando cada caso con atención y compromiso.</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i><span>Coberturas adaptadas a tus necesidades reales</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Acompañamiento antes, durante y después de contratar</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Una red de aseguradoras reconocidas en EE. UU.</span></li>
+          </ul>
+          <a class="link-arrow" style="margin-top:30px" href="./html/principal/asesores.html">Conoce a nuestros asesores <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="people" data-reveal style="--d:120ms">
+          <a class="person-card cutout" href="./html/principal/asesores.html#maria">
+            <img src="./images/web/maria-william.webp" alt="Maria William" loading="lazy">
+            <span class="tag"><strong>Maria William</strong><span>Seguros de salud</span></span>
+          </a>
+          <a class="person-card" href="./html/principal/asesores.html#vicente">
+            <img src="./images/web/vicente-morillo.webp" alt="Vicente Morillo" loading="lazy">
+            <span class="tag"><strong>Vicente Morillo</strong><span>Asesor de servicios</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
 
+    <section class="partners section-tight" aria-labelledby="aliados-titulo">
+      <div class="container">
+        <div class="partners-head" data-reveal>
+          <div>
+            <p class="eyebrow">Aliados</p>
+            <h2 class="h2" id="aliados-titulo">Aseguradoras con las que trabajamos</h2>
+          </div>
+          <p class="muted" style="max-width:40ch">Comparamos entre compañías líderes para ofrecerte un servicio integral y confiable.</p>
+        </div>
+      </div>
+      <div class="marquee" data-reveal>
+        <div class="marquee-track">
+              <div class="logo-pill"><img src="./images/web/logo-ambetter.webp" alt="Ambetter Health" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-amerihealth.webp" alt="AmeriHealth" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-ameritas.webp" alt="Ameritas" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-bluecross.webp" alt="Blue Cross Blue Shield" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-cigna.webp" alt="Cigna" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-combined.webp" alt="Combined Insurance" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-fidelity.webp" alt="Fidelity Life" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-floridablue.webp" alt="Florida Blue" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-molina.webp" alt="Molina Healthcare" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-oscar.webp" alt="Oscar" loading="lazy"></div>
+              <div class="logo-pill"><img src="./images/web/logo-unitedhealthcare.webp" alt="UnitedHealthcare" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
 
-    <div id="footer"></div><!-- inportar footer -->
-    <script src="scripts/index-script.js"></script> <!-- inportar script de asociados -->
+  </main>
 
-    <script src="assets/script.js"></script>
-    <script>
-        // Cargar HEADER
-        fetch('Parciales HF/header.html')
-            .then(res => res.text())
-            .then(data => {
-                document.getElementById('header-placeholder').innerHTML = data;
-
-                // Cargar el script del menú luego de insertar el header
-                const script = document.createElement('script');
-                script.src = 'assets/script.js';
-                document.body.appendChild(script);
-            });
-
-        // Cargar FOOTER
-        fetch('Parciales HF/footer.html')
-            .then(res => res.text())
-            .then(data => {
-                document.getElementById('footer-placeholder').innerHTML = data;
-            });
-    </script>
-
+  <script src="./assets/js/main.js" defer></script>
 </body>
+</html>

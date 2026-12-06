@@ -1,81 +1,76 @@
-<!-- En el <head> -->
-<link rel="stylesheet" href="/assets/Css/HeaderFooter.css"> <!-- Estilos header/footer -->
-<link rel="stylesheet" href="/styles/asesoresstyles.css"> <!-- Estilos asesoresstyles.css -->
-<link rel="shortcut icon" href="/images/favi-icon/faviicon.png" type="image/x-icon"> <!-- Favicon -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- Iconos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Asesores | Mavi Insurance</title>
+  <meta name="description" content="Conoce a los asesores de Mavi Insurance y escríbeles directamente por WhatsApp.">
+  <meta name="theme-color" content="#f4a5bb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Asesores | Mavi Insurance">
+  <meta property="og:description" content="Conoce a los asesores de Mavi Insurance y escríbeles directamente por WhatsApp.">
+  <link rel="icon" type="image/png" href="../../images/web/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../images/web/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..700,0..100;1,9..144,400..600,0..100&family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/mavi.css">
+</head>
+<body data-page="asesores">
+  <script src="../../assets/js/layout.js" data-root="../../"></script>
 
-<body>
-  <!-- HEADER -->
-  <div id="header-placeholder"></div>
+  <main id="contenido">
 
-
-
-
-
-
-
-  <!-- Contenido principal aquí -->
-  <section class="asesores-pro">
-    <div class="asesor">
-      <div class="top-banner">
-        <img src="/images/nosotros-asesores/MariaWilliam.png" alt="Asesor 1">
-        <div class="datos">
-          <h2>Maria William</h2>
-          <h4>Asesora en Seguros de Salud</h4>
-        </div>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Ruta"><a href="../../index.html">Inicio</a><i class="fa-solid fa-chevron-right"></i><span aria-current="page">Asesores</span></nav>
+        <p class="eyebrow">Nuestro equipo</p>
+        <h1 class="display">Personas reales que <em>te escuchan</em></h1>
+        <p class="lead">Conoce a quienes revisan tu caso, te explican cada opción y te acompañan después de contratar.</p>
       </div>
-      <div class="contenido">
-        <div class="bio">
-          <h3>“Tu bienestar, nuestra prioridad.”</h3>
-          <p>Con más de 5 años de experiencia en asesoría de seguros de salud, Maria William acompaña a nuestros clientes a
-            encontrar la mejor protección con un enfoque humano y empático. Está comprometida en brindar tranquilidad y
-            soluciones reales.</p>
-        </div>
-        
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <article class="advisor" id="maria" style="scroll-margin-top:110px">
+          <div class="advisor-media cutout" data-reveal>
+            <img src="../../images/web/maria-william.webp" alt="Maria William, asesora en seguros de salud" loading="lazy">
+          </div>
+          <div data-reveal style="--d:120ms">
+            <h2 class="h2">Maria William</h2>
+            <p class="role">Asesora en seguros de salud</p>
+            <blockquote>“Tu bienestar, nuestra prioridad.”</blockquote>
+            <p class="bio">Con más de 5 años de experiencia en asesoría de seguros de salud, Maria acompaña a nuestros clientes a encontrar la mejor protección con un enfoque humano y empático. Está comprometida en brindar tranquilidad y soluciones reales.</p>
+            <div class="chips">
+              <span class="chip"><i class="fa-solid fa-heart-pulse"></i>Seguros de salud</span>
+              <span class="chip green"><i class="fa-solid fa-award"></i>5+ años de experiencia</span>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/17863487699?text=Hola%2C%20quisiera%20hablar%20con%20Maria%20William%20sobre%20un%20seguro." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>Escribir a Maria</a>
+          </div>
+        </article>
+
+        <article class="advisor flip" id="vicente" style="scroll-margin-top:110px">
+          <div class="advisor-media" data-reveal>
+            <img src="../../images/web/vicente-morillo.webp" alt="Vicente Morillo, asesor de servicios" loading="lazy">
+          </div>
+          <div data-reveal style="--d:120ms">
+            <h2 class="h2">Vicente Morillo</h2>
+            <p class="role">Asesor de servicios</p>
+            <blockquote>“Protege lo que más valoras.”</blockquote>
+            <p class="bio">Vicente es experto en seguros de hospitalización. Su atención personalizada y su enfoque técnico lo convierten en uno de los asesores más confiables. Siempre está dispuesto a ayudarte a elegir la mejor cobertura.</p>
+            <div class="chips">
+              <span class="chip"><i class="fa-solid fa-bed-pulse"></i>Hospitalización</span>
+              <span class="chip green"><i class="fa-solid fa-user-check"></i>Atención personalizada</span>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/17863487699?text=Hola%2C%20quisiera%20hablar%20con%20Vicente%20Morillo%20sobre%20un%20seguro." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>Escribir a Vicente</a>
+          </div>
+        </article>
       </div>
-    </div>
+    </section>
 
-    <div class="asesor">
-      <div class="top-banner">
-        <img src="/images/nosotros-asesores/Vicente Morillo.jpg" alt="Asesor 2">
-        <div class="datos">
-          <h2>Vicente Morillo</h2>
-          <h4>Asesor de servicios</h4>
-        </div>
-      </div>
-      <div class="contenido">
-        <div class="bio">
-          <h3>“Protege lo que más valoras.”</h3>
-          <p>Vicente es experto en seguros de hospitalizaciones. Su atención personalizada y su enfoque técnico lo
-            convierten en uno de los asesores más confiables. Siempre está dispuesto a ayudarte a elegir la mejor
-            cobertura.</p>
-        </div>
-        
-      </div>
-    </div>
-  </section>
+  </main>
 
-
-
-  <!-- FOOTER -->
-  <div id="footer-placeholder"></div>
-
-  <!-- Script principal -->
-  <script src="/assets/script.js"></script>
-
-  <script>
-    // Cargar HEADER (ajusta ruta según ubicación del HTML)
-    fetch('../../Parciales HF/header.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('header-placeholder').innerHTML = data;
-      });
-
-    // Cargar FOOTER
-    fetch('../../Parciales HF/footer.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('footer-placeholder').innerHTML = data;
-      });
-  </script>
+  <script src="../../assets/js/main.js" defer></script>
 </body>
+</html>

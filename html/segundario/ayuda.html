@@ -1,52 +1,105 @@
-<!-- En el <head> -->
-<link rel="stylesheet" href="/assets/Css/HeaderFooter.css"> <!-- Estilos header/footer -->
-<link rel="shortcut icon" href="/images/favi-icon/faviicon.png" type="image/x-icon"> <!-- Favicon -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- Iconos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Centro de ayuda | Mavi Insurance</title>
+  <meta name="description" content="Guías, glosario de seguros y formas rápidas de contactar a Mavi Insurance.">
+  <meta name="theme-color" content="#f4a5bb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro de ayuda | Mavi Insurance">
+  <meta property="og:description" content="Guías, glosario de seguros y formas rápidas de contactar a Mavi Insurance.">
+  <link rel="icon" type="image/png" href="../../images/web/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../images/web/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..700,0..100;1,9..144,400..600,0..100&family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/mavi.css">
+</head>
+<body data-page="ayuda">
+  <script src="../../assets/js/layout.js" data-root="../../"></script>
 
-<body>
-  <!-- HEADER -->
-  <div id="header-placeholder"></div>
+  <main id="contenido">
 
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Ruta"><a href="../../index.html">Inicio</a><i class="fa-solid fa-chevron-right"></i><span aria-current="page">Ayuda</span></nav>
+        <p class="eyebrow">Centro de ayuda</p>
+        <h1 class="display">Todo para <em>entender</em> tu seguro</h1>
+        <p class="lead">Guías rápidas, un glosario sin tecnicismos y los caminos más cortos para hablar con nosotros.</p>
+      </div>
+    </section>
 
+    <section class="section" style="padding-top:8px">
+      <div class="container">
+        <div class="cards-4">
+          <a class="quick" href="../../html/principal/contacto.html" data-reveal>
+            <span class="ic"><i class="fa-solid fa-file-signature"></i></span>
+            <h3>Quiero cotizar</h3>
+            <p>Déjanos tus datos y recibe opciones por WhatsApp.</p>
+            <span class="link-arrow">Ir al formulario <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="quick" href="../../html/segundario/FAQs.html" data-reveal style="--d:80ms">
+            <span class="ic"><i class="fa-regular fa-circle-question"></i></span>
+            <h3>Preguntas frecuentes</h3>
+            <p>Respuestas a las dudas más comunes.</p>
+            <span class="link-arrow">Ver preguntas <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="quick" href="../../html/segundario/soporte.html" data-reveal style="--d:160ms">
+            <span class="ic"><i class="fa-solid fa-headset"></i></span>
+            <h3>Ya soy cliente</h3>
+            <p>Cambios, pagos o ayuda con un reclamo.</p>
+            <span class="link-arrow">Ir a soporte <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a class="quick" href="https://wa.me/17863487699?text=Hola%2C%20necesito%20ayuda%20con%20un%20seguro." target="_blank" rel="noopener" data-reveal style="--d:240ms">
+            <span class="ic"><i class="fab fa-whatsapp"></i></span>
+            <h3>Hablar con alguien</h3>
+            <p>Escríbenos y una persona te responde.</p>
+            <span class="link-arrow">Abrir WhatsApp <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
 
+    <section class="section" style="background:#fff" aria-labelledby="prep-titulo">
+      <div class="container split" style="align-items:start">
+        <div data-reveal>
+          <p class="eyebrow">Antes de cotizar</p>
+          <h2 class="h2" id="prep-titulo">Prepárate en <em>5 minutos</em></h2>
+          <p class="lead" style="margin-top:18px">Con estos datos podemos darte opciones precisas desde el primer mensaje.</p>
+        </div>
+        <ol class="prep" data-reveal style="--d:120ms">
+          <li><div><strong>Estado donde vives</strong><span>Las opciones y precios cambian según el estado.</span></div></li>
+          <li><div><strong>Edades de las personas a asegurar</strong><span>Tú, tu pareja, tus hijos u otros familiares.</span></div></li>
+          <li><div><strong>Tu cobertura actual</strong><span>Si ya tienes seguro médico, cuál es y qué deducible tiene.</span></div></li>
+          <li><div><strong>Presupuesto mensual aproximado</strong><span>Así te mostramos opciones que de verdad puedes mantener.</span></div></li>
+          <li><div><strong>Qué te preocupa cubrir</strong><span>Una hospitalización, un accidente, tu familia, tus ingresos…</span></div></li>
+        </ol>
+      </div>
+    </section>
 
+    <section class="section" aria-labelledby="glosario-titulo">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Glosario</p>
+          <h2 class="h2" id="glosario-titulo">Palabras de seguros, <em>sin enredos</em></h2>
+        </div>
+        <dl class="glossary" data-reveal>
+          <div class="term"><dt>Prima</dt><dd>El monto que pagas, mensual o anual, para mantener tu seguro activo.</dd></div>
+          <div class="term"><dt>Deducible</dt><dd>Lo que pagas de tu bolsillo antes de que el seguro empiece a cubrir ciertos gastos.</dd></div>
+          <div class="term"><dt>Copago</dt><dd>Un monto fijo que pagas por un servicio, por ejemplo una consulta médica.</dd></div>
+          <div class="term"><dt>Coaseguro</dt><dd>El porcentaje del costo que compartes con la aseguradora después de cubrir el deducible.</dd></div>
+          <div class="term"><dt>Beneficiario</dt><dd>La persona que recibe el pago de la póliza, por ejemplo en un seguro de vida.</dd></div>
+          <div class="term"><dt>Período de espera</dt><dd>El tiempo entre la contratación y el momento en que ciertas coberturas se activan.</dd></div>
+          <div class="term"><dt>Beneficio en efectivo</dt><dd>Un pago directo a ti, no al hospital, que puedes usar en lo que necesites.</dd></div>
+          <div class="term"><dt>Póliza</dt><dd>El contrato que detalla tus coberturas, exclusiones y condiciones.</dd></div>
+        </dl>
+      </div>
+    </section>
 
+  </main>
 
-
-  <!-- Contenido principal aquí -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  <!-- FOOTER -->
-  <div id="footer-placeholder"></div>
-
-  <!-- Script principal -->
-  <script src="/assets/script.js"></script>
-
-  <script>
-    // Cargar HEADER (ajusta ruta según ubicación del HTML)
-    fetch('../../Parciales HF/header.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('header-placeholder').innerHTML = data;
-      });
-
-    // Cargar FOOTER
-    fetch('../../Parciales HF/footer.html')
-      .then(res => res.text())
-      .then(data => {
-        document.getElementById('footer-placeholder').innerHTML = data;
-      });
-  </script>
+  <script src="../../assets/js/main.js" defer></script>
 </body>
+</html>
